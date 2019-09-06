@@ -8,5 +8,4 @@
 
 - [Aim-India-Foundation-NGO-Live-Website](Aim-India-Foundation-WebDev-Internship-Using-Jsp-Servlet-Jstl-Jdbc-MySql-Bootstrap)
 
-*https://Lightningspeedmatchmaker.com* (in Private repo for comercial purposes)
-
+- *https://Lightningspeedmatchmaker.com* (in Private repo for security/commercial purposes,USA project)
